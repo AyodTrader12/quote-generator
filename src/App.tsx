@@ -121,6 +121,25 @@ const [animKey,setAnimKey] = useState(0)
 const [toast,setToast] = useState({show:false,message:""})
 const canvasRef = useRef<HTMLCanvasElement>(null)
 
+const showToast = (message:string) => {
+  setToast({show:true, message})
+  setTimeout(() => setToast({show:false, message:""}), 2200)
+}
+
+const loadQuote = async(tag?:string) => {
+  setLoading(true)
+  setError("")
+  try{
+   const q = await fetchRandomQuote(tag)
+   setQuotes(q)
+   setAnimKey((k) => k + 1)
+  }catch{
+    setError("Failed to load quote. Try again.")
+  }finally{
+    setLoading(false)
+  }
+[]}
+
 
   return (
     <div>
