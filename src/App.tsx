@@ -9,7 +9,10 @@ interface iQuote {
   tags:string[],
   authorSlug:string,
   dateAdded:string,
+
 }
+
+
 
 async function fetchRandomQuote(tag?:string):Promise<iQuote> {
   const url = tag

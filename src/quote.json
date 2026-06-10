@@ -1,0 +1,1102 @@
+[
+  {
+    "_id": "q001",
+    "content": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs",
+    "authorSlug": "steve-jobs",
+    "tags": [
+      "inspirational",
+      "work"
+    ],
+    "dateAdded": "2011-10-05"
+  },
+  {
+    "_id": "q002",
+    "content": "In the middle of every difficulty lies opportunity.",
+    "author": "Albert Einstein",
+    "authorSlug": "albert-einstein",
+    "tags": [
+      "inspirational",
+      "wisdom"
+    ],
+    "dateAdded": "1955-04-18"
+  },
+  {
+    "_id": "q003",
+    "content": "It does not matter how slowly you go as long as you do not stop.",
+    "author": "Confucius",
+    "authorSlug": "confucius",
+    "tags": [
+      "perseverance",
+      "wisdom"
+    ],
+    "dateAdded": "0479-11-21"
+  },
+  {
+    "_id": "q004",
+    "content": "Life is what happens when you're busy making other plans.",
+    "author": "John Lennon",
+    "authorSlug": "john-lennon",
+    "tags": [
+      "life",
+      "humor"
+    ],
+    "dateAdded": "1980-12-08"
+  },
+  {
+    "_id": "q005",
+    "content": "You have power over your mind — not outside events. Realize this, and you will find strength.",
+    "author": "Marcus Aurelius",
+    "authorSlug": "marcus-aurelius",
+    "tags": [
+      "stoicism",
+      "wisdom"
+    ],
+    "dateAdded": "0180-03-17"
+  },
+  {
+    "_id": "q006",
+    "content": "The unexamined life is not worth living.",
+    "author": "Socrates",
+    "authorSlug": "socrates",
+    "tags": [
+      "philosophy",
+      "wisdom"
+    ],
+    "dateAdded": "0399-05-07"
+  },
+  {
+    "_id": "q007",
+    "content": "Spread love everywhere you go. Let no one ever come to you without leaving happier.",
+    "author": "Mother Teresa",
+    "authorSlug": "mother-teresa",
+    "tags": [
+      "love",
+      "kindness"
+    ],
+    "dateAdded": "1997-09-05"
+  },
+  {
+    "_id": "q008",
+    "content": "When you reach the end of your rope, tie a knot in it and hang on.",
+    "author": "Franklin D. Roosevelt",
+    "authorSlug": "franklin-d-roosevelt",
+    "tags": [
+      "perseverance",
+      "inspirational"
+    ],
+    "dateAdded": "1945-04-12"
+  },
+  {
+    "_id": "q009",
+    "content": "Always remember that you are absolutely unique. Just like everyone else.",
+    "author": "Margaret Mead",
+    "authorSlug": "margaret-mead",
+    "tags": [
+      "humor",
+      "life"
+    ],
+    "dateAdded": "1978-11-15"
+  },
+  {
+    "_id": "q010",
+    "content": "Do not go where the path may lead, go instead where there is no path and leave a trail.",
+    "author": "Ralph Waldo Emerson",
+    "authorSlug": "ralph-waldo-emerson",
+    "tags": [
+      "inspirational",
+      "courage"
+    ],
+    "dateAdded": "1882-04-27"
+  },
+  {
+    "_id": "q011",
+    "content": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky",
+    "authorSlug": "wayne-gretzky",
+    "tags": [
+      "success",
+      "motivational"
+    ],
+    "dateAdded": "1999-04-18"
+  },
+  {
+    "_id": "q012",
+    "content": "Whether you think you can or you think you can't, you're right.",
+    "author": "Henry Ford",
+    "authorSlug": "henry-ford",
+    "tags": [
+      "success",
+      "mindset"
+    ],
+    "dateAdded": "1947-04-07"
+  },
+  {
+    "_id": "q013",
+    "content": "The only impossible journey is the one you never begin.",
+    "author": "Tony Robbins",
+    "authorSlug": "tony-robbins",
+    "tags": [
+      "motivational",
+      "courage"
+    ],
+    "dateAdded": "2001-01-01"
+  },
+  {
+    "_id": "q014",
+    "content": "In three words I can sum up everything I've learned about life: it goes on.",
+    "author": "Robert Frost",
+    "authorSlug": "robert-frost",
+    "tags": [
+      "life",
+      "wisdom"
+    ],
+    "dateAdded": "1963-01-29"
+  },
+  {
+    "_id": "q015",
+    "content": "To be yourself in a world that is constantly trying to make you something else is the greatest accomplishment.",
+    "author": "Ralph Waldo Emerson",
+    "authorSlug": "ralph-waldo-emerson",
+    "tags": [
+      "identity",
+      "wisdom"
+    ],
+    "dateAdded": "1882-04-27"
+  },
+  {
+    "_id": "q016",
+    "content": "It is during our darkest moments that we must focus to see the light.",
+    "author": "Aristotle",
+    "authorSlug": "aristotle",
+    "tags": [
+      "hope",
+      "wisdom"
+    ],
+    "dateAdded": "0322-03-07"
+  },
+  {
+    "_id": "q017",
+    "content": "Do not pray for an easy life; pray for the strength to endure a difficult one.",
+    "author": "Bruce Lee",
+    "authorSlug": "bruce-lee",
+    "tags": [
+      "strength",
+      "perseverance"
+    ],
+    "dateAdded": "1973-07-20"
+  },
+  {
+    "_id": "q018",
+    "content": "Darkness cannot drive out darkness; only light can do that. Hate cannot drive out hate; only love can do that.",
+    "author": "Martin Luther King Jr.",
+    "authorSlug": "martin-luther-king-jr",
+    "tags": [
+      "love",
+      "peace"
+    ],
+    "dateAdded": "1968-04-04"
+  },
+  {
+    "_id": "q019",
+    "content": "The best time to plant a tree was 20 years ago. The second best time is now.",
+    "author": "Chinese Proverb",
+    "authorSlug": "chinese-proverb",
+    "tags": [
+      "wisdom",
+      "action"
+    ],
+    "dateAdded": "1900-01-01"
+  },
+  {
+    "_id": "q020",
+    "content": "An unexamined life is not worth living.",
+    "author": "Socrates",
+    "authorSlug": "socrates",
+    "tags": [
+      "philosophy",
+      "life"
+    ],
+    "dateAdded": "0399-05-07"
+  },
+  {
+    "_id": "q021",
+    "content": "Eighty percent of success is showing up.",
+    "author": "Woody Allen",
+    "authorSlug": "woody-allen",
+    "tags": [
+      "success",
+      "humor"
+    ],
+    "dateAdded": "1975-06-01"
+  },
+  {
+    "_id": "q022",
+    "content": "Your time is limited, so don't waste it living someone else's life.",
+    "author": "Steve Jobs",
+    "authorSlug": "steve-jobs",
+    "tags": [
+      "life",
+      "inspirational"
+    ],
+    "dateAdded": "2005-06-12"
+  },
+  {
+    "_id": "q023",
+    "content": "Not everything that is faced can be changed, but nothing can be changed until it is faced.",
+    "author": "James Baldwin",
+    "authorSlug": "james-baldwin",
+    "tags": [
+      "change",
+      "courage"
+    ],
+    "dateAdded": "1987-12-01"
+  },
+  {
+    "_id": "q024",
+    "content": "You must be the change you wish to see in the world.",
+    "author": "Mahatma Gandhi",
+    "authorSlug": "mahatma-gandhi",
+    "tags": [
+      "change",
+      "wisdom"
+    ],
+    "dateAdded": "1948-01-30"
+  },
+  {
+    "_id": "q025",
+    "content": "We accept the love we think we deserve.",
+    "author": "Stephen Chbosky",
+    "authorSlug": "stephen-chbosky",
+    "tags": [
+      "love",
+      "self-worth"
+    ],
+    "dateAdded": "1999-02-01"
+  },
+  {
+    "_id": "q026",
+    "content": "If you tell the truth, you don't have to remember anything.",
+    "author": "Mark Twain",
+    "authorSlug": "mark-twain",
+    "tags": [
+      "truth",
+      "humor"
+    ],
+    "dateAdded": "1910-04-21"
+  },
+  {
+    "_id": "q027",
+    "content": "A friend is someone who knows all about you and still loves you.",
+    "author": "Elbert Hubbard",
+    "authorSlug": "elbert-hubbard",
+    "tags": [
+      "friendship",
+      "love"
+    ],
+    "dateAdded": "1915-05-07"
+  },
+  {
+    "_id": "q028",
+    "content": "To live is the rarest thing in the world. Most people exist, that is all.",
+    "author": "Oscar Wilde",
+    "authorSlug": "oscar-wilde",
+    "tags": [
+      "life",
+      "philosophy"
+    ],
+    "dateAdded": "1900-11-30"
+  },
+  {
+    "_id": "q029",
+    "content": "I have not failed. I've just found 10,000 ways that won't work.",
+    "author": "Thomas A. Edison",
+    "authorSlug": "thomas-a-edison",
+    "tags": [
+      "perseverance",
+      "success"
+    ],
+    "dateAdded": "1931-10-18"
+  },
+  {
+    "_id": "q030",
+    "content": "The greatest glory in living lies not in never falling, but in rising every time we fall.",
+    "author": "Nelson Mandela",
+    "authorSlug": "nelson-mandela",
+    "tags": [
+      "perseverance",
+      "inspirational"
+    ],
+    "dateAdded": "2013-12-05"
+  },
+  {
+    "_id": "q031",
+    "content": "The way to get started is to quit talking and begin doing.",
+    "author": "Walt Disney",
+    "authorSlug": "walt-disney",
+    "tags": [
+      "action",
+      "success"
+    ],
+    "dateAdded": "1966-12-15"
+  },
+  {
+    "_id": "q032",
+    "content": "Life is either a daring adventure or nothing at all.",
+    "author": "Helen Keller",
+    "authorSlug": "helen-keller",
+    "tags": [
+      "life",
+      "courage"
+    ],
+    "dateAdded": "1968-06-01"
+  },
+  {
+    "_id": "q033",
+    "content": "If you want to live a happy life, tie it to a goal, not to people or things.",
+    "author": "Albert Einstein",
+    "authorSlug": "albert-einstein",
+    "tags": [
+      "happiness",
+      "wisdom"
+    ],
+    "dateAdded": "1955-04-18"
+  },
+  {
+    "_id": "q034",
+    "content": "Never let the fear of striking out keep you from playing the game.",
+    "author": "Babe Ruth",
+    "authorSlug": "babe-ruth",
+    "tags": [
+      "courage",
+      "sports"
+    ],
+    "dateAdded": "1948-08-16"
+  },
+  {
+    "_id": "q035",
+    "content": "Money and success don't change people; they merely amplify what is already there.",
+    "author": "Will Smith",
+    "authorSlug": "will-smith",
+    "tags": [
+      "success",
+      "character"
+    ],
+    "dateAdded": "2000-01-01"
+  },
+  {
+    "_id": "q036",
+    "content": "Not how long, but how well you have lived is the main thing.",
+    "author": "Seneca",
+    "authorSlug": "seneca",
+    "tags": [
+      "stoicism",
+      "life"
+    ],
+    "dateAdded": "0065-04-12"
+  },
+  {
+    "_id": "q037",
+    "content": "It is not the mountain we conquer, but ourselves.",
+    "author": "Edmund Hillary",
+    "authorSlug": "edmund-hillary",
+    "tags": [
+      "courage",
+      "perseverance"
+    ],
+    "dateAdded": "2008-01-11"
+  },
+  {
+    "_id": "q038",
+    "content": "In the end, it's not the years in your life that count. It's the life in your years.",
+    "author": "Abraham Lincoln",
+    "authorSlug": "abraham-lincoln",
+    "tags": [
+      "life",
+      "wisdom"
+    ],
+    "dateAdded": "1865-04-15"
+  },
+  {
+    "_id": "q039",
+    "content": "The purpose of our lives is to be happy.",
+    "author": "Dalai Lama",
+    "authorSlug": "dalai-lama",
+    "tags": [
+      "happiness",
+      "life"
+    ],
+    "dateAdded": "2000-01-01"
+  },
+  {
+    "_id": "q040",
+    "content": "Get busy living or get busy dying.",
+    "author": "Stephen King",
+    "authorSlug": "stephen-king",
+    "tags": [
+      "life",
+      "action"
+    ],
+    "dateAdded": "1982-01-01"
+  },
+  {
+    "_id": "q041",
+    "content": "You only live once, but if you do it right, once is enough.",
+    "author": "Mae West",
+    "authorSlug": "mae-west",
+    "tags": [
+      "life",
+      "humor"
+    ],
+    "dateAdded": "1980-11-22"
+  },
+  {
+    "_id": "q042",
+    "content": "Many of life's failures are people who did not realize how close they were to success when they gave up.",
+    "author": "Thomas A. Edison",
+    "authorSlug": "thomas-a-edison",
+    "tags": [
+      "perseverance",
+      "success"
+    ],
+    "dateAdded": "1931-10-18"
+  },
+  {
+    "_id": "q043",
+    "content": "You have brains in your head. You have feet in your shoes. You can steer yourself any direction you choose.",
+    "author": "Dr. Seuss",
+    "authorSlug": "dr-seuss",
+    "tags": [
+      "inspirational",
+      "life"
+    ],
+    "dateAdded": "1991-09-24"
+  },
+  {
+    "_id": "q044",
+    "content": "If life were predictable it would cease to be life, and be without flavor.",
+    "author": "Eleanor Roosevelt",
+    "authorSlug": "eleanor-roosevelt",
+    "tags": [
+      "life",
+      "wisdom"
+    ],
+    "dateAdded": "1962-11-07"
+  },
+  {
+    "_id": "q045",
+    "content": "If you look at what you have in life, you'll always have more.",
+    "author": "Oprah Winfrey",
+    "authorSlug": "oprah-winfrey",
+    "tags": [
+      "gratitude",
+      "happiness"
+    ],
+    "dateAdded": "2000-01-01"
+  },
+  {
+    "_id": "q046",
+    "content": "If you want to achieve greatness stop asking for permission.",
+    "author": "Anonymous",
+    "authorSlug": "anonymous",
+    "tags": [
+      "courage",
+      "success"
+    ],
+    "dateAdded": "2010-01-01"
+  },
+  {
+    "_id": "q047",
+    "content": "Things work out best for those who make the best of how things work out.",
+    "author": "John Wooden",
+    "authorSlug": "john-wooden",
+    "tags": [
+      "optimism",
+      "wisdom"
+    ],
+    "dateAdded": "2010-06-04"
+  },
+  {
+    "_id": "q048",
+    "content": "To win in life, you need to learn to lose.",
+    "author": "Carmine Gallo",
+    "authorSlug": "carmine-gallo",
+    "tags": [
+      "success",
+      "resilience"
+    ],
+    "dateAdded": "2014-01-01"
+  },
+  {
+    "_id": "q049",
+    "content": "It is never too late to be what you might have been.",
+    "author": "George Eliot",
+    "authorSlug": "george-eliot",
+    "tags": [
+      "hope",
+      "life"
+    ],
+    "dateAdded": "1880-12-22"
+  },
+  {
+    "_id": "q050",
+    "content": "A person who never made a mistake never tried anything new.",
+    "author": "Albert Einstein",
+    "authorSlug": "albert-einstein",
+    "tags": [
+      "growth",
+      "wisdom"
+    ],
+    "dateAdded": "1955-04-18"
+  },
+  {
+    "_id": "q051",
+    "content": "The secret of getting ahead is getting started.",
+    "author": "Mark Twain",
+    "authorSlug": "mark-twain",
+    "tags": [
+      "action",
+      "success"
+    ],
+    "dateAdded": "1910-04-21"
+  },
+  {
+    "_id": "q052",
+    "content": "It's not whether you get knocked down; it's whether you get up.",
+    "author": "Vince Lombardi",
+    "authorSlug": "vince-lombardi",
+    "tags": [
+      "resilience",
+      "sports"
+    ],
+    "dateAdded": "1970-09-03"
+  },
+  {
+    "_id": "q053",
+    "content": "People often say that motivation doesn't last. Well, neither does bathing — that's why we recommend it daily.",
+    "author": "Zig Ziglar",
+    "authorSlug": "zig-ziglar",
+    "tags": [
+      "humor",
+      "motivational"
+    ],
+    "dateAdded": "2012-11-28"
+  },
+  {
+    "_id": "q054",
+    "content": "Believe you can and you're halfway there.",
+    "author": "Theodore Roosevelt",
+    "authorSlug": "theodore-roosevelt",
+    "tags": [
+      "mindset",
+      "motivational"
+    ],
+    "dateAdded": "1919-01-06"
+  },
+  {
+    "_id": "q055",
+    "content": "I've learned that people will forget what you said, people will forget what you did, but people will never forget how you made them feel.",
+    "author": "Maya Angelou",
+    "authorSlug": "maya-angelou",
+    "tags": [
+      "wisdom",
+      "kindness"
+    ],
+    "dateAdded": "2014-05-28"
+  },
+  {
+    "_id": "q056",
+    "content": "Everything you've ever wanted is on the other side of fear.",
+    "author": "George Addair",
+    "authorSlug": "george-addair",
+    "tags": [
+      "courage",
+      "motivational"
+    ],
+    "dateAdded": "1906-01-01"
+  },
+  {
+    "_id": "q057",
+    "content": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "author": "Winston Churchill",
+    "authorSlug": "winston-churchill",
+    "tags": [
+      "success",
+      "courage"
+    ],
+    "dateAdded": "1965-01-24"
+  },
+  {
+    "_id": "q058",
+    "content": "Happiness is not something ready-made. It comes from your own actions.",
+    "author": "Dalai Lama",
+    "authorSlug": "dalai-lama",
+    "tags": [
+      "happiness",
+      "action"
+    ],
+    "dateAdded": "2000-01-01"
+  },
+  {
+    "_id": "q059",
+    "content": "The only person you are destined to become is the person you decide to be.",
+    "author": "Ralph Waldo Emerson",
+    "authorSlug": "ralph-waldo-emerson",
+    "tags": [
+      "identity",
+      "inspirational"
+    ],
+    "dateAdded": "1882-04-27"
+  },
+  {
+    "_id": "q060",
+    "content": "Go confidently in the direction of your dreams. Live the life you have imagined.",
+    "author": "Henry David Thoreau",
+    "authorSlug": "henry-david-thoreau",
+    "tags": [
+      "dreams",
+      "courage"
+    ],
+    "dateAdded": "1862-05-06"
+  },
+  {
+    "_id": "q061",
+    "content": "When I let go of what I am, I become what I might be.",
+    "author": "Lao Tzu",
+    "authorSlug": "lao-tzu",
+    "tags": [
+      "wisdom",
+      "growth"
+    ],
+    "dateAdded": "0531-01-01"
+  },
+  {
+    "_id": "q062",
+    "content": "If you want to lift yourself up, lift up someone else.",
+    "author": "Booker T. Washington",
+    "authorSlug": "booker-t-washington",
+    "tags": [
+      "kindness",
+      "service"
+    ],
+    "dateAdded": "1915-11-14"
+  },
+  {
+    "_id": "q063",
+    "content": "I am not a product of my circumstances. I am a product of my decisions.",
+    "author": "Stephen Covey",
+    "authorSlug": "stephen-covey",
+    "tags": [
+      "mindset",
+      "responsibility"
+    ],
+    "dateAdded": "2012-07-16"
+  },
+  {
+    "_id": "q064",
+    "content": "Too many of us are not living our dreams because we are living our fears.",
+    "author": "Les Brown",
+    "authorSlug": "les-brown",
+    "tags": [
+      "dreams",
+      "fear"
+    ],
+    "dateAdded": "2000-01-01"
+  },
+  {
+    "_id": "q065",
+    "content": "I find that the harder I work, the more luck I seem to have.",
+    "author": "Thomas Jefferson",
+    "authorSlug": "thomas-jefferson",
+    "tags": [
+      "work",
+      "success"
+    ],
+    "dateAdded": "1826-07-04"
+  },
+  {
+    "_id": "q066",
+    "content": "The difference between ordinary and extraordinary is that little extra.",
+    "author": "Jimmy Johnson",
+    "authorSlug": "jimmy-johnson",
+    "tags": [
+      "excellence",
+      "work"
+    ],
+    "dateAdded": "2000-01-01"
+  },
+  {
+    "_id": "q067",
+    "content": "Do or do not. There is no try.",
+    "author": "Yoda",
+    "authorSlug": "yoda",
+    "tags": [
+      "action",
+      "wisdom"
+    ],
+    "dateAdded": "1980-05-21"
+  },
+  {
+    "_id": "q068",
+    "content": "Education is the most powerful weapon which you can use to change the world.",
+    "author": "Nelson Mandela",
+    "authorSlug": "nelson-mandela",
+    "tags": [
+      "education",
+      "change"
+    ],
+    "dateAdded": "2013-12-05"
+  },
+  {
+    "_id": "q069",
+    "content": "I alone cannot change the world, but I can cast a stone across the water to create many ripples.",
+    "author": "Mother Teresa",
+    "authorSlug": "mother-teresa",
+    "tags": [
+      "change",
+      "hope"
+    ],
+    "dateAdded": "1997-09-05"
+  },
+  {
+    "_id": "q070",
+    "content": "What you get by achieving your goals is not as important as what you become by achieving your goals.",
+    "author": "Zig Ziglar",
+    "authorSlug": "zig-ziglar",
+    "tags": [
+      "growth",
+      "success"
+    ],
+    "dateAdded": "2012-11-28"
+  },
+  {
+    "_id": "q071",
+    "content": "Perfection is not attainable, but if we chase perfection we can catch excellence.",
+    "author": "Vince Lombardi",
+    "authorSlug": "vince-lombardi",
+    "tags": [
+      "excellence",
+      "sports"
+    ],
+    "dateAdded": "1970-09-03"
+  },
+  {
+    "_id": "q072",
+    "content": "Life is not measured by the number of breaths we take, but by the moments that take our breath away.",
+    "author": "Maya Angelou",
+    "authorSlug": "maya-angelou",
+    "tags": [
+      "life",
+      "inspirational"
+    ],
+    "dateAdded": "2014-05-28"
+  },
+  {
+    "_id": "q073",
+    "content": "If you can dream it, you can achieve it.",
+    "author": "Zig Ziglar",
+    "authorSlug": "zig-ziglar",
+    "tags": [
+      "dreams",
+      "motivational"
+    ],
+    "dateAdded": "2012-11-28"
+  },
+  {
+    "_id": "q074",
+    "content": "It's not about how hard you hit. It's about how hard you can get hit and keep moving forward.",
+    "author": "Sylvester Stallone",
+    "authorSlug": "sylvester-stallone",
+    "tags": [
+      "resilience",
+      "perseverance"
+    ],
+    "dateAdded": "2006-11-17"
+  },
+  {
+    "_id": "q075",
+    "content": "How wonderful it is that nobody need wait a single moment before starting to improve the world.",
+    "author": "Anne Frank",
+    "authorSlug": "anne-frank",
+    "tags": [
+      "hope",
+      "action"
+    ],
+    "dateAdded": "1945-04-01"
+  },
+  {
+    "_id": "q076",
+    "content": "The real test is not whether you avoid this failure, because you won't. It's whether you let it harden or shame you into inaction.",
+    "author": "Barack Obama",
+    "authorSlug": "barack-obama",
+    "tags": [
+      "resilience",
+      "failure"
+    ],
+    "dateAdded": "2009-01-20"
+  },
+  {
+    "_id": "q077",
+    "content": "We must accept finite disappointment, but never lose infinite hope.",
+    "author": "Martin Luther King Jr.",
+    "authorSlug": "martin-luther-king-jr",
+    "tags": [
+      "hope",
+      "resilience"
+    ],
+    "dateAdded": "1968-04-04"
+  },
+  {
+    "_id": "q078",
+    "content": "Do what you can, with what you have, where you are.",
+    "author": "Theodore Roosevelt",
+    "authorSlug": "theodore-roosevelt",
+    "tags": [
+      "action",
+      "wisdom"
+    ],
+    "dateAdded": "1919-01-06"
+  },
+  {
+    "_id": "q079",
+    "content": "If you judge people, you have no time to love them.",
+    "author": "Mother Teresa",
+    "authorSlug": "mother-teresa",
+    "tags": [
+      "love",
+      "kindness"
+    ],
+    "dateAdded": "1997-09-05"
+  },
+  {
+    "_id": "q080",
+    "content": "Nothing is impossible. The word itself says 'I'm possible'.",
+    "author": "Audrey Hepburn",
+    "authorSlug": "audrey-hepburn",
+    "tags": [
+      "motivational",
+      "humor"
+    ],
+    "dateAdded": "1993-01-20"
+  },
+  {
+    "_id": "q081",
+    "content": "Keep your face always toward the sunshine — and shadows will fall behind you.",
+    "author": "Walt Whitman",
+    "authorSlug": "walt-whitman",
+    "tags": [
+      "optimism",
+      "life"
+    ],
+    "dateAdded": "1892-03-26"
+  },
+  {
+    "_id": "q082",
+    "content": "Those who dare to fail miserably can achieve greatly.",
+    "author": "John F. Kennedy",
+    "authorSlug": "john-f-kennedy",
+    "tags": [
+      "courage",
+      "success"
+    ],
+    "dateAdded": "1963-11-22"
+  },
+  {
+    "_id": "q083",
+    "content": "The only way out of the labyrinth of suffering is to forgive.",
+    "author": "John Green",
+    "authorSlug": "john-green",
+    "tags": [
+      "forgiveness",
+      "wisdom"
+    ],
+    "dateAdded": "2005-03-14"
+  },
+  {
+    "_id": "q084",
+    "content": "Waste no more time arguing about what a good man should be. Be one.",
+    "author": "Marcus Aurelius",
+    "authorSlug": "marcus-aurelius",
+    "tags": [
+      "stoicism",
+      "character"
+    ],
+    "dateAdded": "0180-03-17"
+  },
+  {
+    "_id": "q085",
+    "content": "Never bend your head. Always hold it high. Look the world straight in the eye.",
+    "author": "Helen Keller",
+    "authorSlug": "helen-keller",
+    "tags": [
+      "courage",
+      "confidence"
+    ],
+    "dateAdded": "1968-06-01"
+  },
+  {
+    "_id": "q086",
+    "content": "One day the people that didn't believe in you will tell everyone how they met you.",
+    "author": "Johnny Depp",
+    "authorSlug": "johnny-depp",
+    "tags": [
+      "success",
+      "motivational"
+    ],
+    "dateAdded": "2000-01-01"
+  },
+  {
+    "_id": "q087",
+    "content": "The most wasted of all days is one without laughter.",
+    "author": "e. e. cummings",
+    "authorSlug": "e-e-cummings",
+    "tags": [
+      "humor",
+      "happiness"
+    ],
+    "dateAdded": "1962-09-03"
+  },
+  {
+    "_id": "q088",
+    "content": "We know what we are, but know not what we may be.",
+    "author": "William Shakespeare",
+    "authorSlug": "william-shakespeare",
+    "tags": [
+      "philosophy",
+      "identity"
+    ],
+    "dateAdded": "1616-04-23"
+  },
+  {
+    "_id": "q089",
+    "content": "It is better to be hated for what you are than to be loved for what you are not.",
+    "author": "Andre Gide",
+    "authorSlug": "andre-gide",
+    "tags": [
+      "identity",
+      "truth"
+    ],
+    "dateAdded": "1951-02-19"
+  },
+  {
+    "_id": "q090",
+    "content": "Imagination is more important than knowledge.",
+    "author": "Albert Einstein",
+    "authorSlug": "albert-einstein",
+    "tags": [
+      "creativity",
+      "wisdom"
+    ],
+    "dateAdded": "1955-04-18"
+  },
+  {
+    "_id": "q091",
+    "content": "The mind is everything. What you think you become.",
+    "author": "Buddha",
+    "authorSlug": "buddha",
+    "tags": [
+      "mindset",
+      "wisdom"
+    ],
+    "dateAdded": "0483-05-01"
+  },
+  {
+    "_id": "q092",
+    "content": "Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do.",
+    "author": "Mark Twain",
+    "authorSlug": "mark-twain",
+    "tags": [
+      "action",
+      "regret"
+    ],
+    "dateAdded": "1910-04-21"
+  },
+  {
+    "_id": "q093",
+    "content": "Good friends, good books, and a sleepy conscience: this is the ideal life.",
+    "author": "Mark Twain",
+    "authorSlug": "mark-twain",
+    "tags": [
+      "friendship",
+      "humor"
+    ],
+    "dateAdded": "1910-04-21"
+  },
+  {
+    "_id": "q094",
+    "content": "It does not matter how slowly you go, so long as you do not stop.",
+    "author": "Confucius",
+    "authorSlug": "confucius",
+    "tags": [
+      "perseverance",
+      "wisdom"
+    ],
+    "dateAdded": "0479-11-21"
+  },
+  {
+    "_id": "q095",
+    "content": "Our greatest fear should not be of failure, but of succeeding at things in life that don't really matter.",
+    "author": "Francis Chan",
+    "authorSlug": "francis-chan",
+    "tags": [
+      "purpose",
+      "wisdom"
+    ],
+    "dateAdded": "2008-01-01"
+  },
+  {
+    "_id": "q096",
+    "content": "You can't use up creativity. The more you use, the more you have.",
+    "author": "Maya Angelou",
+    "authorSlug": "maya-angelou",
+    "tags": [
+      "creativity",
+      "wisdom"
+    ],
+    "dateAdded": "2014-05-28"
+  },
+  {
+    "_id": "q097",
+    "content": "Do one thing every day that scares you.",
+    "author": "Eleanor Roosevelt",
+    "authorSlug": "eleanor-roosevelt",
+    "tags": [
+      "courage",
+      "growth"
+    ],
+    "dateAdded": "1962-11-07"
+  },
+  {
+    "_id": "q098",
+    "content": "Well-behaved women seldom make history.",
+    "author": "Laurel Thatcher Ulrich",
+    "authorSlug": "laurel-thatcher-ulrich",
+    "tags": [
+      "courage",
+      "humor"
+    ],
+    "dateAdded": "1976-01-01"
+  },
+  {
+    "_id": "q099",
+    "content": "The most courageous act is still to think for yourself. Aloud.",
+    "author": "Coco Chanel",
+    "authorSlug": "coco-chanel",
+    "tags": [
+      "courage",
+      "identity"
+    ],
+    "dateAdded": "1971-01-10"
+  },
+  {
+    "_id": "q100",
+    "content": "The only thing we have to fear is fear itself.",
+    "author": "Franklin D. Roosevelt",
+    "authorSlug": "franklin-d-roosevelt",
+    "tags": [
+      "courage",
+      "fear"
+    ],
+    "dateAdded": "1945-04-12"
+  }
+]
